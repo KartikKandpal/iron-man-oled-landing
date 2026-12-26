@@ -2,7 +2,7 @@
 
 A 37-frame Iron Man landing animation on a 128×64 OLED, driven by an ESP32.
 
-![Demo](demo.jpg)
+![Demo](demo.png)
 
 ## Hardware
 - Classic ESP32 board
