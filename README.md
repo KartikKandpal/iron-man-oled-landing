@@ -23,7 +23,7 @@ A 37-frame Iron Man landing animation on a 128×64 OLED, driven by an ESP32.
 3. Select your ESP32 board and port, then upload.
 
 ## Status
-Hardware testing pending.
+Hardware working.
 
 ## Credits
 Fan project. Iron Man belongs to Marvel.
